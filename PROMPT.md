@@ -261,3 +261,5 @@
 
 现在就开始。有可用背景就直接做最有价值的工作，信息不足就先问我最关键的那个问题。
 ```
+
+[《个人工作知识库》](https://github.com/duruifeng01-pixel/personal-work-knowledge-base) · 作者 [duruifeng01-pixel](https://github.com/duruifeng01-pixel) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

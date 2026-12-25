@@ -50,3 +50,13 @@ AI 会针对经常变动或容易遗漏的事项提出定期巡检建议。用�
 如果工具仅支持聊天，可直接粘贴相关资料，并保存 AI 生成的交接笔记，供下次对话使用。
 
 个人工作资料请保存在私人工作区，避免上传到公开仓库。
+
+## 许可与署名
+
+本仓库的说明文档和提示词采用[知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)，允许使用、复制、修改和分享，包括商业用途。
+
+分享时请保留原作者署名、原作链接和许可信息。如有修改，请注明，并保留已有的修改说明。完整条款见 [LICENSE](./LICENSE)。
+
+**署名示例**
+
+> [《个人工作知识库》](https://github.com/duruifeng01-pixel/personal-work-knowledge-base) · 作者 [duruifeng01-pixel](https://github.com/duruifeng01-pixel) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
